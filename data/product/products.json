@@ -1,0 +1,40 @@
+[
+    { "category": "pc", "id": 1, "name": "Ultra 9 Processor 285K / RTX 5090 OC 32GB / 128GB DDR5", "img": "/ikd/pc1.png", "price": 10736 },
+    { "category": "pc", "id": 2, "name": "Intel® Core™ I9-14900KS / RTX 5080 16GB / 32GB DDR5", "img": "/ikd/pc2.png", "price": 10232 },
+    { "category": "pc", "id": 3, "name": "AMD Ryzen 7 9800X3D / RTX 5070 Ti 16GB / 32GB DDR5", "img": "/ikd/pc3.png", "price": 9566 },
+    { "category": "pc", "id": 4, "name": "Intel® Core™ I9-14900KS / RTX 5070 Ti 16GB / 32GB DDR5", "img": "/ikd/pc4.png", "price": 9034 },
+    { "category": "pc", "id": 5, "name": "Intel® Core™ I9 12900KF / RTX 5080 16GB / 32GB DDR5", "img": "/ikd/pc5.png", "price": 7994 },
+    { "category": "pc", "id": 6, "name": "Intel® Core™ I5-14600K / RTX 5070 12GB / 32GB DDR5", "img": "/ikd/pc6.png", "price": 6068 },
+    { "category": "pc", "id": 7, "name": "AMD Ryzen 7 7800X3D / RTX 5070 Ti 16GB / 64GB DDR5", "img": "/ikd/pc7.png", "price": 5441 },
+    { "category": "pc", "id": 8, "name": "Intel® Core™ I7 14700 KF / RTX 5060 8GB / 16GB DDR5n", "img": "/ikd/pc8.png", "price": 4728  },
+
+
+    { "category": "monitor", "id": 9, "name": "Xiaomi G Pro 27i ELA5585EU", "img": "/ikd/monitor1.png", "price": 1029 },
+    { "category": "monitor", "id": 10, "name": "Acer Nitro VG272UV3BMIIPX", "img": "/ikd/monitor2.png", "price": 545 },
+    { "category": "monitor", "id": 11, "name": "Acer EK1 EK271EBI - 27 Inch", "img": "/ikd/monitor3.png", "price": 320 },
+    { "category": "monitor", "id": 12, "name": "Acer V247YE0BI - 23.8 Inch", "img": "/ikd/monitor4.png", "price": 500 },
+    { "category": "monitor", "id": 13, "name": "Msi Mpg 275CQRXF - 27 Inch", "img": "/ikd/monitor5.png", "price": 1130 },
+    { "category": "monitor", "id": 14, "name": "Samsung Odyssey G5 LS32CG550EIXCI - 32 Inch", "img": "/ikd/monitor6.png", "price": 750 },
+    { "category": "monitor", "id": 15, "name": "Xiaomi A27Ui ELA6221EU", "img": "/ikd/monitor7.png", "price": 755 },
+    { "category": "monitor", "id": 16, "name": "Gigabyte GS32Q - 31.5 Inch", "img": "/ikd/monitor8.png", "price": 755 },
+
+
+    { "category": "peripherals", "id": 17, "name": "Razer Huntsman V3 Pro", "img": "/ikd/keyboard.png", "price": 750 },
+    { "category": "peripherals", "id": 18, "name": "Razer Viper V3 pro", "img": "/ikd/mouse.png", "price": 499 },
+    { "category": "peripherals", "id": 19, "name": "HyperX Cloud III Gam Black-Red", "img": "/ikd/headset.png", "price": 299 },
+    { "category": "peripherals", "id": 20, "name": "Trust Mylox GXT 735G Grey WL", "img": "/ikd/gamepad.png", "price": 119 },
+    { "category": "peripherals", "id": 21, "name": "SteelSeries QcK Prism Cloth", "img": "/ikd/mousepad.png", "price": 125 },
+    { "category": "peripherals", "id": 22, "name": "Logitech C270", "img": "/ikd/webcam.png", "price": 85 },
+    { "category": "peripherals", "id": 23, "name": "HyperX QuadCast 2", "img": "/ikd/mic.png", "price": 439 },
+    { "category": "peripherals", "id": 24, "name": "Trust Javv GXT 606B RGB", "img": "/ikd/dinamics.png", "price": 110 },
+  
+    { "category": "laptop", "id": 25, "name": "ნოუთბუქი - Acer AG17-31P - 17.3 Inch", "img": "/ikd/laptop1.png", "price": 1562 },
+    { "category": "laptop", "id": 26, "name": "ნოუთბუქი - Acer Aspire 17 A17-51M-54AL - 17.3 Inch", "img": "/ikd/laptop2.png", "price": 1639 },
+    { "category": "laptop", "id": 27, "name": " ნოუთბუქი - Acer AL15-71P15.6 - 15.6 Inch", "img": "/ikd/laptop3.png", "price": 1830 },
+    { "category": "laptop", "id": 28, "name": "ნოუთბუქი - Gigabyte Aorus 16X 9KG-43KZC54SD - 16 Inch", "img": "/ikd/laptop4.png", "price": 4199 },
+    { "category": "laptop", "id": 29, "name": "ნოუთბუქი - Acer Nitro V 5ANV15-51-77R7 - 15.6 Inch", "img": "/ikd/laptop5.png", "price": 2968 },
+    { "category": "laptop", "id": 30, "name": "ნოუთბუქი - Asus Tuf Gaming A15 FX507 - 15.6 Inch", "img": "/ikd/laptop6.png", "price": 2899 },
+    { "category": "laptop", "id": 31, "name": "ნოუთბუქი - Acer Predator Helios Neo 14 PHN14-51", "img": "/ikd/laptop7.png", "price": 4499 },
+    { "category": "laptop", "id": 32, "name": "ნოუთბუქი - Lenovo IdeaPad Slim 3", "img": "/ikd/laptop.jpg", "price": 1600 }
+  ]
+  

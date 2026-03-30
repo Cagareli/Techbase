@@ -1,0 +1,26 @@
+[
+    {   
+        "id": 1,
+        "category": "pc",
+        "name": "pc",
+        "img": "/category/pc.png"
+    },
+    {
+        "id": 2,
+        "category": "monitors",
+        "name": "monitors",
+        "img": "/category/monitors.png" 
+    },
+    {
+        "id": 3,
+        "category": "peripherals",
+        "name": "peripherals",
+        "img": "/category/peripherals.png"
+    },
+    {   
+        "id": 4,
+        "category": "laptops",
+        "name": "laptop",
+        "img": "/category/laptop.png"
+    }
+]
